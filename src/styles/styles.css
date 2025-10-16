@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.page-home {
+  background: #d6f6df;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+
+.page-expenses {
+  background-color: #d6f6df;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.page-add {
+  background: #d6f6df;
+  min-height: 100vh;
+  padding: 16px;
+}

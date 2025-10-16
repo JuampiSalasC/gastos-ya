@@ -1,0 +1,70 @@
+.page-add {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.form-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #bfead0;
+  border-radius: 14px;
+  box-shadow: 0 10px 20px rgba(16, 163, 72, 0.10);
+  padding: 18px;
+}
+
+.form-title {
+  margin: 0 0 12px 0;
+  color: #0d6b43;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+.form-row {
+  display: grid;
+  gap: 6px;
+}
+
+.form input[type="text"],
+.form input[type="number"],
+.form input[type="date"],
+.form select {
+  padding: 10px 12px;
+  border: 1px solid #d8f1e2;
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #0d6b43;
+  background: #fff;
+  color: #0d6b43;
+  cursor: pointer;
+}
+
+.btn:hover { 
+  background: #eef9f2; 
+  color: #10a348; 
+}
+
+.btn-primary {
+  background: #10a348;
+  color: #fff;
+  border-color: #10a348;
+}
+
